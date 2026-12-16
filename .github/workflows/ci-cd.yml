@@ -2,7 +2,7 @@ name: Node.js CI/CD Pipeline
 on:
 push:
 branches: [dev, main, test, staging, production] pull_request:
-branches: [main, test, staging, production]
+branches: [test, staging, production]
 jobs:
 build-and-install:
 runs-on: ubuntu-latest
